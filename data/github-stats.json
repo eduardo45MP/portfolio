@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:50:42.448Z",
+  "generated_at": "2026-12-08T14:00:14.145Z",
   "followers": 10,
   "public_repos": 16,
   "stars_total": 0,
@@ -37,6 +37,20 @@
   ],
   "recent_commits": [
     {
+      "repo": "crowley",
+      "message": "docs: add Crowley development roadmap",
+      "sha": "1a7e0fd",
+      "date": "2026-12-07T21:00:51Z",
+      "url": "https://github.com/eduardo45MP/crowley/commit/1a7e0fd443307825bb513f15b4dc94a62138907b"
+    },
+    {
+      "repo": "portfolio",
+      "message": "chore: update GitHub stats",
+      "sha": "6ebacbd",
+      "date": "2026-12-07T12:50:42Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/6ebacbd7d0683f1e48da6c452fa0e1d13c213136"
+    },
+    {
       "repo": "portfolio",
       "message": "chore: update GitHub stats",
       "sha": "c92c9f9",
@@ -65,13 +79,6 @@
       "url": "https://github.com/eduardo45MP/portfolio/commit/52342baf8bea14466609d8507a671829c3096912"
     },
     {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "41d5b54",
-      "date": "2026-12-01T20:35:56Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/41d5b548960839c76d63e9ff9624169650ced5dc"
-    },
-    {
       "repo": "crowley",
       "message": "feat: complete editorial reporting pipeline",
       "sha": "7ead85d",
@@ -84,13 +91,6 @@
       "sha": "3425a11",
       "date": "2026-08-26T17:53:44Z",
       "url": "https://github.com/eduardo45MP/crowley/commit/3425a11f46d445c87bb5381746d5fd3210a79ba5"
-    },
-    {
-      "repo": "crowley",
-      "message": "feat: implementa pipeline determinístico de market intelligence",
-      "sha": "0eb4ffd",
-      "date": "2026-08-22T17:20:58Z",
-      "url": "https://github.com/eduardo45MP/crowley/commit/0eb4ffdea73fb1754f28a169b5dce07682affb81"
     }
   ]
 }
