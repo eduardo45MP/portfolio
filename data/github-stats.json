@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:00:14.145Z",
+  "generated_at": "2026-12-09T16:03:48.681Z",
   "followers": 10,
   "public_repos": 16,
   "stars_total": 0,
@@ -37,6 +37,13 @@
   ],
   "recent_commits": [
     {
+      "repo": "portfolio",
+      "message": "chore: update GitHub stats",
+      "sha": "f519f35",
+      "date": "2026-12-08T14:00:14Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/f519f3545efb0cf19d791d2129d440ce576b0178"
+    },
+    {
       "repo": "crowley",
       "message": "docs: add Crowley development roadmap",
       "sha": "1a7e0fd",
@@ -70,13 +77,6 @@
       "sha": "de92fe5",
       "date": "2026-12-04T03:58:43Z",
       "url": "https://github.com/eduardo45MP/portfolio/commit/de92fe5edf65db7813a0500a3040f0f8030ab5de"
-    },
-    {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "52342ba",
-      "date": "2026-12-03T01:46:31Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/52342baf8bea14466609d8507a671829c3096912"
     },
     {
       "repo": "crowley",
