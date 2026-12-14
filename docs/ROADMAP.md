@@ -61,7 +61,7 @@ The roadmap lives in the repository and is intentionally absent from the homepag
 - [x] Start local HTTP environment.
 - [x] Perform preliminary desktop visual inspection.
 - [x] Inspect local HTTP request logs.
-- [ ] Complete production environment verification.
+- [x] Complete production environment verification.
 - [ ] Complete functional and responsive testing.
 - [ ] Complete documentation review.
 - [ ] Consolidate final development backlog.
@@ -96,7 +96,7 @@ is authorised.
 | ID | Description | Priority | Status |
 | --- | --- | --- | --- |
 | AUD-01 | Legacy project anchor references | High | Confirmed |
-| AUD-02 | Production and local environment equivalence | Medium | Investigation |
+| AUD-02 | Production and local environment equivalence | Medium | Resolved |
 | AUD-03 | Outdated architecture documentation | Medium | Confirmed |
 | AUD-04 | GitHub statistics automation relevance | Medium | Investigation |
 | AUD-05 | Legacy project page visual consistency | Medium | Confirmed |
@@ -142,10 +142,11 @@ directly to the intended homepage section.
 
 ### AUD-02 — Production and local environment equivalence
 
-- [ ] Resolve AUD-02.
+- [x] Resolve AUD-02.
 - Type: Investigation.
 - Priority: Medium.
-- Status: Investigation.
+- Status: Resolved.
+- Resolved: 2026-12-14.
 - Identified: 2026-12-07.
 
 #### Description
@@ -166,6 +167,15 @@ No production deployment defect has been confirmed.
 - Verify homepage structure, assets and navigation.
 - Distinguish deployment inconsistencies from stale indexing.
 - Document the investigation outcome.
+
+#### Investigation outcome
+
+Production integrity verified on 2026-12-14.
+All 23 inspected assets matched the remote reference.
+No deployment defect was identified.
+Historical indexing discrepancies remain unconfirmed.
+
+Full report: [AUD-02 investigation](audits/AUD-02.md).
 
 ### AUD-03 — Outdated architecture documentation
 
@@ -475,7 +485,7 @@ yet been systematically validated.
 - [ ] All identified findings have a backlog identifier.
 - [ ] Confirmed defects are distinguished from investigations.
 - [ ] Every backlog entry has a priority and acceptance criteria.
-- [ ] Production and local environments have been compared.
+- [x] Production and local environments have been compared.
 - [ ] Documentation inconsistencies have been recorded.
 - [ ] Outstanding validation activities have been identified.
 - [ ] Final backlog has been reviewed and approved.
