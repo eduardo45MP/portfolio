@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:43:17.811Z",
+  "generated_at": "2026-12-15T22:45:38.316Z",
   "followers": 10,
   "public_repos": 16,
   "stars_total": 0,
@@ -38,38 +38,38 @@
   "recent_commits": [
     {
       "repo": "portfolio",
+      "message": "Merge pull request #6 from eduardo45MP/docs/december-2026-audit",
+      "sha": "6d72a4a",
+      "date": "2026-12-14T19:33:10Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/6d72a4ad2cabc34761e28300b930d1d697ead426"
+    },
+    {
+      "repo": "portfolio",
+      "message": "docs: resolve AUD-02 production equivalence investigation",
+      "sha": "193309d",
+      "date": "2026-12-14T19:28:57Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/193309d7ef34e2ec2a5eb6e486e899adef3a1fe0"
+    },
+    {
+      "repo": "portfolio",
+      "message": "docs: establish December 2026 audit roadmap",
+      "sha": "b366775",
+      "date": "2026-12-14T19:28:51Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/b36677554d2abdb307cf4aedf92a6dce1a1c45e2"
+    },
+    {
+      "repo": "portfolio",
+      "message": "chore: update GitHub stats",
+      "sha": "5ce4a4a",
+      "date": "2026-12-14T18:43:17Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/5ce4a4a852fa81dabe2419094fe489336ca259bf"
+    },
+    {
+      "repo": "portfolio",
       "message": "chore: update GitHub stats",
       "sha": "e6cd94b",
       "date": "2026-12-13T17:09:14Z",
       "url": "https://github.com/eduardo45MP/portfolio/commit/e6cd94bbff037d8c17f67656884e6b5189ce7044"
-    },
-    {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "a38b842",
-      "date": "2026-12-12T17:50:39Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/a38b842b338b917a16c3497add7178b7336d7df7"
-    },
-    {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "de72b6f",
-      "date": "2026-12-11T19:07:23Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/de72b6f9ef8be548f94f7404699e73b42882ab91"
-    },
-    {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "d0cd171",
-      "date": "2026-12-10T17:49:56Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/d0cd1715229e4d866b4eb0b5dc54eff8e34d7507"
-    },
-    {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "06ef4f0",
-      "date": "2026-12-09T16:03:48Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/06ef4f0a71d10f6f56e00fdeb9d9758bccfd5ca8"
     },
     {
       "repo": "crowley",
