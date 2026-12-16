@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:45:38.316Z",
+  "generated_at": "2026-12-16T14:01:08.272Z",
   "followers": 10,
   "public_repos": 16,
   "stars_total": 0,
@@ -38,6 +38,13 @@
   "recent_commits": [
     {
       "repo": "portfolio",
+      "message": "chore: update GitHub stats",
+      "sha": "8403784",
+      "date": "2026-12-15T22:45:38Z",
+      "url": "https://github.com/eduardo45MP/portfolio/commit/8403784671ab2a23fd67ae728ae3d9d15d595afb"
+    },
+    {
+      "repo": "portfolio",
       "message": "Merge pull request #6 from eduardo45MP/docs/december-2026-audit",
       "sha": "6d72a4a",
       "date": "2026-12-14T19:33:10Z",
@@ -63,13 +70,6 @@
       "sha": "5ce4a4a",
       "date": "2026-12-14T18:43:17Z",
       "url": "https://github.com/eduardo45MP/portfolio/commit/5ce4a4a852fa81dabe2419094fe489336ca259bf"
-    },
-    {
-      "repo": "portfolio",
-      "message": "chore: update GitHub stats",
-      "sha": "e6cd94b",
-      "date": "2026-12-13T17:09:14Z",
-      "url": "https://github.com/eduardo45MP/portfolio/commit/e6cd94bbff037d8c17f67656884e6b5189ce7044"
     },
     {
       "repo": "crowley",
